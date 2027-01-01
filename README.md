@@ -1,4 +1,4 @@
-# 🚀 Odoo × JG University Hackathon 2027
+🚀 Odoo × JG University Hackathon 2027
 
 Welcome to our hackathon project repository!
 
