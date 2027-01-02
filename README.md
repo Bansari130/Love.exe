@@ -1,158 +1,110 @@
-🐾 PASHUMITRA – PET CARE & VETERINARY CLINIC MANAGEMENT SYSTEM
+# 🐾 PashuMitra – Pet Care & Veterinary Clinic Management System
 
-Odoo × JG University Hackathon 2027
+**Odoo × JG University Hackathon 2027**
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-📌 ABOUT THE PROJECT
+## 📌 About the Project
 
-PashuMitra is a Pet Care and Veterinary Clinic Management System developed using Odoo 20.
+PashuMitra is a Pet Care and Veterinary Clinic Management System developed using **Odoo 20**.
 
 The platform aims to simplify veterinary clinic operations by bringing pet registration, appointments, medical records, vaccinations, boarding and kennel management into one centralized system.
 
 Our goal is to make pet healthcare management smarter, easier and more organized.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+## ✨ Key Features
 
-✨ KEY FEATURES
+| Module | Capabilities |
+|---|---|
+| **Pet Registration** | Register and manage pet profiles and pet-related information |
+| **Appointment Management** | Schedule appointments and organize veterinary visits |
+| **Medical Records** | Maintain medical history and store treatment information |
+| **Vaccination Management** | Maintain vaccination records and track upcoming vaccinations |
+| **Boarding Management** | Manage pet boarding information and track boarding activities |
+| **Kennel Management** | Organize kennel information and manage availability |
+| **Dashboard & Analytics** | View key clinic metrics in one place |
 
-1. Pet Registration
-   - Register and manage pet profiles.
-   - Maintain pet-related information.
+### 📊 Dashboard Metrics
 
-2. Appointment Management
-   - Schedule and manage appointments.
-   - Organize veterinary visits.
+- Total Pets
+- Today's Appointments
+- Upcoming Vaccinations
+- Active Boarding
+- Monthly Revenue
+- Low Stock Products
 
-3. Medical Records
-   - Maintain medical history.
-   - Store treatment information.
+## 🧰 Technology Stack
 
-4. Vaccination Management
-   - Maintain vaccination records.
-   - Track upcoming vaccinations.
+| Layer | Technology |
+|---|---|
+| Backend | Python |
+| ERP Framework | Odoo 20 |
+| Frontend | XML, HTML, CSS |
+| Database | PostgreSQL |
+| Access Control | CSV & XML |
 
-5. Boarding Management
-   - Manage pet boarding information.
-   - Track boarding activities.
+## 📁 Project Structure
 
-6. Kennel Management
-   - Organize kennel information.
-   - Manage kennel availability.
-
-7. Dashboard & Analytics
-   - Total Pets
-   - Today's Appointments
-   - Upcoming Vaccinations
-   - Active Boarding
-   - Monthly Revenue
-   - Low Stock Products
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-🧰 TECHNOLOGY STACK
-
-Backend: Python
-ERP Framework: Odoo 20
-Frontend: XML, HTML, CSS
-Database: PostgreSQL
-Access Control: CSV & XML
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-📁 PROJECT STRUCTURE
-
+```text
 pashumitra/
-│
 ├── __init__.py
 ├── __manifest__.py
-│
 ├── models/
 │   ├── __init__.py
 │   ├── pet.py
 │   ├── operations.py
 │   └── dashboard.py
-│
 ├── security/
 │   ├── pashumitra_groups.xml
 │   └── ir.access.csv
-│
 └── views/
     ├── pet_views.xml
     ├── operations_views.xml
     ├── dashboard_views.xml
     └── menus.xml
+```
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+## ⚙️ Installation & Setup
 
-⚙️ INSTALLATION & SETUP
+### Requirements
 
-Requirements:
 - Odoo 20
 - PostgreSQL
 - Python
 
-Installation Steps:
+### Installation Steps
 
 1. Download or clone the project repository.
-2. Copy the pashumitra folder into your custom_addons directory.
-3. Configure the custom_addons path in odoo.conf.
+2. Copy the `pashumitra` folder into your `custom_addons` directory.
+3. Configure the `custom_addons` path in `odoo.conf`.
 4. Restart the Odoo service.
 5. Open Odoo in your browser.
-6. Enable Developer Mode.
-7. Navigate to Apps.
-8. Click Update Apps List.
-9. Search for PashuMitra Pet Clinic.
-10. Click Install.
+6. Enable **Developer Mode**.
+7. Navigate to **Apps**.
+8. Click **Update Apps List**.
+9. Search for **PashuMitra Pet Clinic**.
+10. Click **Install**.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+## 👥 Team Members
 
-🖥️ SCREENSHOTS
+- Saumil Doshi
+- Bansari Pandya
 
-Add project screenshots here:
+## 🚀 Future Enhancements
 
-1. Dashboard Preview
-2. Pet Registration
-3. Appointment Management
-4. Medical Records
-5. Vaccination Management
-6. Boarding Management
+- Improved dashboard and analytics
+- Automated appointment reminders
+- Vaccination notifications
+- Advanced reporting
+- Better pet owner communication
+- Enhanced inventory management
 
-Suggested folder:
+## 📄 License
 
-screenshots/
-    dashboard.png
-    pets.png
-    appointments.png
-    medical-records.png
-    vaccinations.png
-    boarding.png
+This project is licensed under **LGPL-3**.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+---
 
-👥 TEAM MEMBERS
-
-Saumil Doshi
-Bansari Pandya
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-🚀 FUTURE ENHANCEMENTS
-
-- Improved dashboard and analytics.
-- Automated appointment reminders.
-- Vaccination notifications.
-- Advanced reporting.
-- Better pet owner communication.
-- Enhanced inventory management.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-📄 LICENSE
-
-LGPL-3
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-🐾 PashuMitra
-Making Pet Care Management Smarter!
+<p align="center">
+  🐾 <strong>PashuMitra</strong><br>
+  Making Pet Care Management Smarter!
+</p>
