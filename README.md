@@ -117,6 +117,11 @@ This project is licensed under **LGPL-3**.
 <img width="1600" height="811" alt="WhatsApp Image 2027-01-02 at 5 19 22 PM" src="https://github.com/user-attachments/assets/dd2b5e7e-4607-4641-8f03-da4127ba8e73" />
 
 <img width="1600" height="811" alt="WhatsApp Image 2027-01-02 at 5 19 47 PM" src="https://github.com/user-attachments/assets/438105bb-f3df-422c-9cc7-4d5f581dfa99" />
+<img width="1227" height="961" alt="image" src="https://github.com/user-attachments/assets/954bdd6e-5cdb-4e2a-b79d-ee1d61bca62a" />
+<img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/44088778-b007-4e8a-8065-c6be2d06a2cb" />
+<img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/c3928415-c6b0-4a62-8cfd-7d2be664638b" />
+<img width="1917" height="913" alt="image" src="https://github.com/user-attachments/assets/060d6880-a179-4c6e-9b9f-5eff63efe019" />
+
 
 <img width="1600" height="812" alt="WhatsApp Image 2027-01-02 at 5 20 01 PM" src="https://github.com/user-attachments/assets/b7b05ea2-fe72-434d-835b-6636d780d2d2" />
 
