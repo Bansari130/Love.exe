@@ -39,4 +39,11 @@
               parent="menu_pashumitra_root"
               action="action_pashumitra_kennels"
               sequence="60"/>
+    <menuitem
+    id="menu_pashumitra_dashboard"
+    name="Dashboard"
+    parent="menu_pashumitra_root"
+    action="action_pashumitra_dashboard"
+    sequence="1"
+/>
 </odoo>
