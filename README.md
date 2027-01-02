@@ -108,3 +108,7 @@ This project is licensed under **LGPL-3**.
   🐾 <strong>PashuMitra</strong><br>
   Making Pet Care Management Smarter!
 </p>
+
+
+<img width="1600" height="780" alt="WhatsApp Image 2027-01-02 at 5 17 10 PM" src="https://github.com/user-attachments/assets/16b4c301-2d30-4008-b428-98832001a37a" />
+
