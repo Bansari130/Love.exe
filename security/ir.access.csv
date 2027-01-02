@@ -1,0 +1,8 @@
+id,name,model_id,group_id/id,operation,domain
+access_pet_staff,Pet Staff,pashumitra.pet,pashumitra.group_pashumitra_user,crud,
+access_appointment_staff,Appointment Staff,pashumitra.appointment,pashumitra.group_pashumitra_user,crud,
+access_medical_staff,Medical Staff,pashumitra.medical.record,pashumitra.group_pashumitra_user,crud,
+access_vaccination_staff,Vaccination Staff,pashumitra.vaccination,pashumitra.group_pashumitra_user,crud,
+access_kennel_staff,Kennel Staff,pashumitra.kennel,pashumitra.group_pashumitra_user,crud,
+access_boarding_staff,Boarding Staff,pashumitra.boarding,pashumitra.group_pashumitra_user,crud,
+access_carelog_staff,Care Log Staff,pashumitra.care.log,pashumitra.group_pashumitra_user,crud,
