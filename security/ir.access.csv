@@ -1,8 +1,9 @@
-id,name,model_id,group_id/id,operation,domain
-access_pet_staff,Pet Staff,pashumitra.pet,pashumitra.group_pashumitra_user,crud,
-access_appointment_staff,Appointment Staff,pashumitra.appointment,pashumitra.group_pashumitra_user,crud,
-access_medical_staff,Medical Staff,pashumitra.medical.record,pashumitra.group_pashumitra_user,crud,
-access_vaccination_staff,Vaccination Staff,pashumitra.vaccination,pashumitra.group_pashumitra_user,crud,
-access_kennel_staff,Kennel Staff,pashumitra.kennel,pashumitra.group_pashumitra_user,crud,
-access_boarding_staff,Boarding Staff,pashumitra.boarding,pashumitra.group_pashumitra_user,crud,
-access_carelog_staff,Care Log Staff,pashumitra.care.log,pashumitra.group_pashumitra_user,crud,
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_pet_staff,Pet Staff,model_pashumitra_pet,pashumitra.group_pashumitra_user,1,1,1,1
+access_appointment_staff,Appointment Staff,model_pashumitra_appointment,pashumitra.group_pashumitra_user,1,1,1,1
+access_medical_staff,Medical Staff,model_pashumitra_medical_record,pashumitra.group_pashumitra_user,1,1,1,1
+access_vaccination_staff,Vaccination Staff,model_pashumitra_vaccination,pashumitra.group_pashumitra_user,1,1,1,1
+access_kennel_staff,Kennel Staff,model_pashumitra_kennel,pashumitra.group_pashumitra_user,1,1,1,1
+access_boarding_staff,Boarding Staff,model_pashumitra_boarding,pashumitra.group_pashumitra_user,1,1,1,1
+access_carelog_staff,Care Log Staff,model_pashumitra_care_log,pashumitra.group_pashumitra_user,1,1,1,1
+access_dashboard_staff,Dashboard Staff,model_pashumitra_dashboard,pashumitra.group_pashumitra_user,1,1,1,1
