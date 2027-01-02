@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_pashumitra_root"
+              name="PashuMitra"
+              sequence="10"/>
+
+    <menuitem id="menu_pashumitra_pets"
+              name="Pets"
+              parent="menu_pashumitra_root"
+              action="action_pashumitra_pets"
+              sequence="10"/>
+
+    <menuitem id="menu_pashumitra_appointments"
+              name="Appointments"
+              parent="menu_pashumitra_root"
+              action="action_pashumitra_appointments"
+              sequence="20"/>
+
+    <menuitem id="menu_pashumitra_medical"
+              name="Medical Records"
+              parent="menu_pashumitra_root"
+              action="action_pashumitra_medical"
+              sequence="30"/>
+
+    <menuitem id="menu_pashumitra_vaccinations"
+              name="Vaccinations"
+              parent="menu_pashumitra_root"
+              action="action_pashumitra_vaccinations"
+              sequence="40"/>
+
+    <menuitem id="menu_pashumitra_boarding"
+              name="Boarding"
+              parent="menu_pashumitra_root"
+              action="action_pashumitra_boarding"
+              sequence="50"/>
+
+    <menuitem id="menu_pashumitra_kennels"
+              name="Kennels"
+              parent="menu_pashumitra_root"
+              action="action_pashumitra_kennels"
+              sequence="60"/>
+</odoo>
