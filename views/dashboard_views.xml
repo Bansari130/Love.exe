@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
 
+    <!-- Dashboard Window Action -->
+    <record id="action_pashumitra_dashboard" model="ir.actions.act_window">
+        <field name="name">PashuMitra Dashboard</field>
+        <field name="res_model">pashumitra.dashboard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+
+    <!-- Dashboard Form View -->
     <record id="view_pashumitra_dashboard_form" model="ir.ui.view">
         <field name="name">pashumitra.dashboard.form</field>
         <field name="model">pashumitra.dashboard</field>
@@ -18,9 +27,7 @@
                 <sheet>
 
                     <div class="oe_title">
-                        <h1 style="color:#173B35;">
-                            PashuMitra
-                        </h1>
+                        <h1 style="color:#173B35;">PashuMitra</h1>
                         <h3 style="color:#6B8F71;">
                             Pet Care Management Dashboard
                         </h3>
@@ -29,13 +36,8 @@
                     <div class="row">
 
                         <div class="col-lg-4 col-md-6">
-                            <div style="background:#E8F5E9;
-                                        border-radius:15px;
-                                        padding:25px;
-                                        margin:10px;">
-                                <h3 style="color:#235C42;">
-                                    Total Pets
-                                </h3>
+                            <div style="background:#E8F5E9;border-radius:15px;padding:25px;margin:10px;">
+                                <h3 style="color:#235C42;">Total Pets</h3>
                                 <h1 style="font-size:40px;color:#173B35;">
                                     <field name="total_pets"/>
                                 </h1>
@@ -44,13 +46,8 @@
                         </div>
 
                         <div class="col-lg-4 col-md-6">
-                            <div style="background:#E8F0FE;
-                                        border-radius:15px;
-                                        padding:25px;
-                                        margin:10px;">
-                                <h3 style="color:#234B78;">
-                                    Today's Appointments
-                                </h3>
+                            <div style="background:#E8F0FE;border-radius:15px;padding:25px;margin:10px;">
+                                <h3 style="color:#234B78;">Today's Appointments</h3>
                                 <h1 style="font-size:40px;color:#173B35;">
                                     <field name="today_appointments"/>
                                 </h1>
@@ -59,13 +56,8 @@
                         </div>
 
                         <div class="col-lg-4 col-md-6">
-                            <div style="background:#FFF3E0;
-                                        border-radius:15px;
-                                        padding:25px;
-                                        margin:10px;">
-                                <h3 style="color:#A65B16;">
-                                    Upcoming Vaccinations
-                                </h3>
+                            <div style="background:#FFF3E0;border-radius:15px;padding:25px;margin:10px;">
+                                <h3 style="color:#A65B16;">Upcoming Vaccinations</h3>
                                 <h1 style="font-size:40px;color:#173B35;">
                                     <field name="upcoming_vaccinations"/>
                                 </h1>
@@ -74,13 +66,8 @@
                         </div>
 
                         <div class="col-lg-4 col-md-6">
-                            <div style="background:#E0F2F1;
-                                        border-radius:15px;
-                                        padding:25px;
-                                        margin:10px;">
-                                <h3 style="color:#176B65;">
-                                    Active Boarding
-                                </h3>
+                            <div style="background:#E0F2F1;border-radius:15px;padding:25px;margin:10px;">
+                                <h3 style="color:#176B65;">Active Boarding</h3>
                                 <h1 style="font-size:40px;color:#173B35;">
                                     <field name="active_boarding"/>
                                 </h1>
@@ -89,29 +76,18 @@
                         </div>
 
                         <div class="col-lg-4 col-md-6">
-                            <div style="background:#EDE7F6;
-                                        border-radius:15px;
-                                        padding:25px;
-                                        margin:10px;">
-                                <h3 style="color:#583C85;">
-                                    Monthly Revenue
-                                </h3>
+                            <div style="background:#EDE7F6;border-radius:15px;padding:25px;margin:10px;">
+                                <h3 style="color:#583C85;">Monthly Revenue</h3>
                                 <h1 style="font-size:32px;color:#173B35;">
-                                    <field name="monthly_revenue"
-                                           widget="monetary"/>
+                                    <field name="monthly_revenue" widget="monetary"/>
                                 </h1>
                                 <span>Posted Customer Invoices</span>
                             </div>
                         </div>
 
                         <div class="col-lg-4 col-md-6">
-                            <div style="background:#FCE4EC;
-                                        border-radius:15px;
-                                        padding:25px;
-                                        margin:10px;">
-                                <h3 style="color:#9C3455;">
-                                    Low Stock Products
-                                </h3>
+                            <div style="background:#FCE4EC;border-radius:15px;padding:25px;margin:10px;">
+                                <h3 style="color:#9C3455;">Low Stock Products</h3>
                                 <h1 style="font-size:40px;color:#173B35;">
                                     <field name="low_stock"/>
                                 </h1>
@@ -125,13 +101,6 @@
             </form>
 
         </field>
-    </record>
-
-    <record id="action_pashumitra_dashboard" model="ir.actions.server">
-        <field name="name">PashuMitra Dashboard</field>
-        <field name="model_id" ref="model_pashumitra_dashboard"/>
-        <field name="state">code</field>
-        <field name="code">action = records.action_open_dashboard()</field>
     </record>
 
 </odoo>
